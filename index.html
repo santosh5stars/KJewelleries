@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K Jewelleries</title>
+<link rel="icon" type="image/png" href="photos/icon.png">
+<meta name="claude:search" content="An online jewellery shop for K Jewelleries in Butwal, Nepal, with sample prices and photos. Browse and filter products, open product pages, save favourites, find a ring size, read a guide to traditional pieces and build an order to send on WhatsApp. Cream, white and dark brown with gold accents and product photos. Also known as an ecommerce storefront demo or jewellery store website template.">
+<meta name="description" content="Jewellery for weddings, Teej, Dashain, Tihar and every day, from K Jewelleries in Butwal. Order on WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500&display=swap">
+<style>
+:root{--red:#211a16;--deep:#17120f;--gold:#8b693e;--sun:#b38a51;--blush:#f8f5ef;--ink:#211a16;--soft:#6f645c;--line:#eee6dc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6vw,72px)}h2{font-size:clamp(34px,4.4vw,52px)}h3{font-size:24px}h1 i,h2 i{color:var(--sun)}.in>h2,.top.mid{text-align:center}.top.mid{display:block}.kick{color:var(--gold);font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin:0 auto 10px}
+p{margin:0;max-width:65ch}a{color:inherit}ul{list-style:none;margin:0;padding:0}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+svg{display:block;max-width:100%}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--red);color:#fff;border:1px solid var(--red);text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.btn:hover{background:var(--sun);border-color:var(--sun);color:var(--deep)}.btn.alt{background:none;color:var(--red)}.btn.alt:hover{background:var(--blush)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--deep)}.btn.sun:hover{background:#cda66e}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.soft{color:var(--soft)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:10px;z-index:30}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+
+<style>
+.note{text-transform:uppercase;letter-spacing:.14em;color:#e8d4b5;font-size:13px}@media(max-width:600px){.note{letter-spacing:.04em;font-size:13px}}
+header{position:sticky;top:0;z-index:8;background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:1380px}
+.logo{font:700 34px/1 'Cormorant Garamond',Georgia,serif;text-decoration:none;margin-right:auto;white-space:nowrap}.logo i{color:var(--gold);font-weight:500}@media(max-width:1180px){.logo{font-size:26px}}
+nav{display:flex;gap:4px}nav a{padding:10px 12px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover,nav a.on{border-color:var(--sun)}
+.ic{background:none;border:0;min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:inherit;text-decoration:none;padding:0 6px}
+.ic svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.ic b{background:var(--sun);color:var(--deep);border-radius:12px;padding:0 7px;font-size:13px}
+.ic b:empty{display:none}#menu{display:none}.tools{display:flex}
+@media(max-width:1100px){#menu{display:inline-flex}header .in{gap:4px}
+nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 16px 16px}nav.open{display:flex}nav a{padding:12px 4px}}
+</style>
+<style>
+.note{position:relative;padding:0 44px 0 0;overflow:hidden;background:linear-gradient(90deg,#17120f,#2b1f17 50%,#17120f);border-bottom:1px solid #b38a5166;white-space:nowrap}
+.track{display:flex;width:max-content;animation:run 48s linear infinite;-webkit-mask:none}.run{display:flex;align-items:center;flex:none}
+.run a{padding:12px 26px;text-decoration:none;background:linear-gradient(100deg,#d9bd92 35%,#fff6e2 50%,#d9bd92 65%) 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:glint 7s ease-in-out infinite}.run a:hover{text-decoration:underline;text-decoration-color:#e3bd82;text-underline-offset:5px}
+.run i{font-style:normal;color:#b38a51;font-size:15px}
+.note::before,.note::after{content:"";position:absolute;z-index:1;top:0;bottom:0;width:70px;pointer-events:none}.note::before{left:0;background:linear-gradient(90deg,#17120f,#17120f00)}.note::after{right:44px;background:linear-gradient(270deg,#17120f,#17120f00)}
+#still{position:absolute;z-index:2;right:0;top:0;bottom:0;width:44px;border:0;background:#17120f;color:#d9bd92;display:grid;place-items:center}#still svg{width:14px;fill:currentColor}
+.note:hover .track,.track:focus-within,.note.held .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}@keyframes glint{0%,55%{background-position:100% 0}100%{background-position:0 0}}
+@media(max-width:600px){.run a{padding:12px 16px}.track{animation-duration:38s}.note::before,.note::after{width:30px}}
+@media(prefers-reduced-motion:reduce){.note{padding:0;overflow-x:auto}#still,.note::before,.note::after{display:none}}
+</style>
+<div class="note" role="region" aria-label="Shop news"><div class="track" id="track"><div class="run"><a href="#wedding">Wedding season collection</a><i aria-hidden="true">✧</i><a href="#contact">Order on WhatsApp</a><i aria-hidden="true">✧</i><a href="#dashain-tihar">Gifts for Dashain and Tihar</a><i aria-hidden="true">✧</i><a href="#teej">Bold pieces for Teej</a><i aria-hidden="true">✧</i><a href="#help">Gift boxes available</a><i aria-hidden="true">✧</i><a href="#ring-size">Find your ring size</a><i aria-hidden="true">✧</i><a href="#contact">Visit us in Butwal, daily 10 am to 7 pm</a><i aria-hidden="true">✧</i></div><div class="run" aria-hidden="true"><a href="#wedding" tabindex="-1">Wedding season collection</a><i aria-hidden="true">✧</i><a href="#contact" tabindex="-1">Order on WhatsApp</a><i aria-hidden="true">✧</i><a href="#dashain-tihar" tabindex="-1">Gifts for Dashain and Tihar</a><i aria-hidden="true">✧</i><a href="#teej" tabindex="-1">Bold pieces for Teej</a><i aria-hidden="true">✧</i><a href="#help" tabindex="-1">Gift boxes available</a><i aria-hidden="true">✧</i><a href="#ring-size" tabindex="-1">Find your ring size</a><i aria-hidden="true">✧</i><a href="#contact" tabindex="-1">Visit us in Butwal, daily 10 am to 7 pm</a><i aria-hidden="true">✧</i></div></div><button id="still" aria-label="Pause moving text" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h2.500v10H4zM9.500 3H12v10H9.500z"/></svg></button></div>
+<header><div class="in">
+  <a class="logo" href="#home" aria-label="K Jewelleries, home"><img src="photos/logo-wide.webp" alt="" width="1207" height="300"></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#shop">Shop</a><a href="#guide">Jewellery guide</a><a href="#ring-size">Ring size</a><a href="#story">Our story</a><a href="#help">Help</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <a class="ic" href="#saved" aria-label="Saved pieces"><svg viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4.300 4.300 0 0 1 8-2 4.300 4.300 0 0 1 8 2c0 6-8 11-8 11z"/></svg><b id="nSaved"></b></a>
+    <button class="ic" id="openBag" aria-label="Open bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 12H4zM9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="nBag"></b></button>
+    <button class="ic" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+
+<style>
+.hero{background:var(--blush);display:grid;grid-template-columns:1fr 1fr;min-height:min(620px,78vh);overflow:hidden}
+.hero>div{padding:48px 24px 56px max(5vw,16px);align-self:center;justify-self:end;width:100%;max-width:665px}
+.hero p{margin-top:18px;font-size:18px;max-width:42ch;color:var(--soft)}.hero>img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}.perks{display:flex;flex-wrap:wrap;justify-content:space-around;gap:8px 28px;padding:24px 5vw;border-bottom:1px solid var(--line);color:var(--soft)}img{display:block;max-width:100%}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:28px}
+.occ{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.occ a{position:relative;display:block;height:330px;overflow:hidden;text-decoration:none;color:#fff;border-radius:0}
+.occ img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.occ div{position:absolute;inset:auto 0 0;padding:64px 18px 16px;background:linear-gradient(transparent,#17120ff2)}
+.occ h3{font-size:25px}.occ a:hover img,.card:hover .pic img{transform:scale(1.05)}.occ img,.pic img{transition:transform .5s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,46%),1fr));gap:28px 18px}
+.card{position:relative;display:flex;flex-direction:column;background:#fff}.grid .card{box-shadow:0 0 0 1px var(--line)}.grid .card h3,.grid .card p,.grid .card strong{margin-left:14px;margin-right:14px}.grid .card>.btn{width:auto;margin:0 14px 14px}.card>a{text-decoration:none;flex:1}
+.pic{aspect-ratio:1;overflow:hidden;border-radius:0;margin-bottom:12px}.pic svg,.pic img{width:100%;height:100%;object-fit:cover}
+.card p{color:var(--soft);font-size:15px}.card strong{display:block;margin:4px 0 12px;color:var(--gold)}
+.card .btn{width:100%;min-height:44px;padding:0 10px}
+.heart{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center}
+.heart svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.8}.heart[aria-pressed=true] svg{fill:currentColor}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.split>svg,.split>.pic{width:100%;border-radius:0}.split p+p,.split h2+p{margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:28px}.steps li{border-top:2px solid var(--sun);padding-top:14px}.steps p{margin-top:6px;color:#c9bdb0}
+.dark{background:var(--deep);color:#fff}.blush{background:var(--blush)}
+@media(max-width:820px){.hero,.split{grid-template-columns:1fr}.hero>div{justify-self:start;padding-bottom:28px}.hero>img{height:380px}.occ,.steps{grid-template-columns:1fr 1fr}.occ a{height:230px}.card h3{font-size:21px}}
+.bar{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:#fff}.chip[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+input,select,textarea{min-height:48px;padding:10px 14px;border:1px solid #cbbfb0;border-radius:4px;background:#fff;width:100%}
+.bar input{flex:1 1 220px}.bar select{flex:0 1 210px}
+label{display:block;font-weight:500;margin-bottom:16px}label input,label select,label textarea{display:block;margin-top:5px;font-weight:400}
+.check{display:flex;gap:10px;align-items:center}.check input{width:22px;min-height:22px;margin:0}
+.crumb{margin-bottom:22px;color:var(--soft)}.price{font-size:26px;margin:14px 0}
+.qty{display:inline-flex;align-items:center;border:1px solid #cbbfb0;border-radius:4px}.qty button{width:44px;height:44px;border:0;background:none;font-size:20px}.qty span{min-width:26px;text-align:center}
+details{border-top:1px solid var(--line);padding:14px 0}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600;min-height:28px}details p{margin-top:8px;color:var(--soft)}
+h4{margin:0 0 6px;color:var(--gold);font-size:15px;font-weight:600}.tales{background:var(--blush)}
+#tales{scroll-margin-top:60px}.tabs{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #d9ccb9;border-bottom:0;background:#fffdfa}.tabs button{border:0;border-right:1px solid #d9ccb9;border-bottom:1px solid #d9ccb9;background:none;padding:14px 8px 16px;font:500 24px/1.2 'Cormorant Garamond',Georgia,serif;position:relative;transition:background .25s,color .25s}.tabs button:last-child{border-right:0}.tabs span{display:block;font:500 16px/1.7 'Noto Serif Devanagari','Nirmala UI','Kohinoor Devanagari',serif;color:var(--gold)}.tabs button:hover{background:#f3eadb}.tabs [aria-selected=true]{background:var(--deep);color:#fff}.tabs [aria-selected=true]:hover{background:var(--deep)}.tabs [aria-selected=true] span{color:#e3bd82}
+.tale{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:#fffdfa;border:1px solid #d9ccb9;border-top:0;animation:show .5s}@keyframes show{from{opacity:.2;transform:translateY(10px)}}
+figure{margin:0;background:var(--deep);display:flex;flex-direction:column}.tpic{position:relative}.tpic img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}.part{color:#d8cab8;padding:18px 22px;font-size:15px;flex:1;display:grid;align-content:center;gap:6px}.part strong{color:#e3bd82;font-weight:600;margin-right:4px}
+.ttext{padding:clamp(26px,3.500vw,48px)}.nep{font:500 clamp(34px,4vw,52px)/1.35 'Noto Serif Devanagari','Nirmala UI','Kohinoor Devanagari',serif;color:#c9a878}.ttext h3{font-size:clamp(38px,4.200vw,54px)}.lead{font:italic 500 clamp(22px,2.200vw,28px)/1.3 'Cormorant Garamond',Georgia,serif;color:var(--gold);margin:8px 0 24px}
+.points{display:grid;gap:18px}.points li{display:flex;gap:16px}.points span{flex:none;width:42px;height:42px;border-radius:50%;background:#f3eadb;color:var(--gold);display:grid;place-items:center}.points svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.points h4{color:var(--ink);font-size:16px;margin:0 0 2px}.points p{color:var(--soft);font-size:15.500px;line-height:1.5}
+.ttext dl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0 28px;padding:18px 0;border-block:1px solid var(--line)}dt{font-size:14px;color:var(--gold);font-weight:600}.ttext dd{margin:2px 0 0;font-size:15px;line-height:1.45}
+.ours{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(28px,6vw,90px)}.ours h2{text-align:left;margin-bottom:14px}.ours p{color:#d3c6b7}.ours h4{color:#e3bd82}.ours li a{display:inline-block;padding:7px 0;color:#eee2d4}
+@media(max-width:820px){.tale,.ours{grid-template-columns:1fr}.tpic img{aspect-ratio:1;object-position:50% 50%}.tpic{aspect-ratio:4/5}.tpic img{aspect-ratio:4/5}}@media(max-width:520px){.tabs{grid-template-columns:1fr 1fr}.tabs button{font-size:21px;padding:10px 6px 12px}}@media(max-width:480px){.ttext dl{grid-template-columns:1fr;gap:12px}}
+.pieces{display:grid;grid-template-columns:repeat(4,1fr);gap:36px 22px;margin-top:40px}.pieces article{display:flex;flex-direction:column;align-items:start}.pieces .pic{width:100%;aspect-ratio:4/5;margin:0 0 18px}.pieces h2{font-size:32px}.pieces p{flex:1;margin:8px 0 18px}.pieces .btn{width:100%;padding:0 10px}@media(max-width:960px){.pieces{grid-template-columns:1fr 1fr}}@media(max-width:520px){.pieces{grid-template-columns:1fr}}
+.size{font:clamp(80px,14vw,150px)/1 'Cormorant Garamond',serif;color:var(--red)}
+input[type=range]{padding:0;border:0;accent-color:var(--sun)}
+.sum{background:var(--blush);padding:24px;border-radius:0}.row{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}.row small{display:block;color:var(--soft);font-size:14px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:var(--blush);padding:22px;border-radius:0;margin:22px 0 0}
+@media(max-width:600px){.hero>div{padding-right:16px}}
+</style>
+<style>
+/* Living photo on the first page */
+.live{position:relative;overflow:hidden;min-height:100%;background:#cbb7a6}.live>svg{position:absolute;inset:0;width:100%;height:100%;max-width:none;transform-origin:48% 55%;animation:breathe 18s ease-in-out infinite alternate}
+@keyframes breathe{from{transform:scale(1)}to{transform:scale(1.05)}}
+.comet{opacity:0;offset-rotate:0deg;animation:travel 6.8s cubic-bezier(.45,.1,.4,1) infinite}
+@keyframes travel{0%{offset-distance:0%;opacity:0}6%{opacity:var(--o)}50%{opacity:var(--o)}58%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+.star{opacity:0;transform-box:fill-box;transform-origin:center;animation:twinkle 5.5s ease-in-out infinite}@keyframes twinkle{0%,62%,100%{opacity:0;transform:scale(.2) rotate(0)}78%{opacity:1;transform:scale(1) rotate(45deg)}}
+.dust{opacity:0;animation:float 11s linear infinite}@keyframes float{0%{opacity:0;transform:translate(0,40px)}25%{opacity:.75}75%{opacity:.5}100%{opacity:0;transform:translate(38px,-190px)}}
+.sweep{position:absolute;inset:-20% auto -20% 0;width:45%;background:linear-gradient(90deg,#fff1cf00,#fff1cf1f 25%,#fff1cf5c 50%,#fff1cf1f 75%,#fff1cf00);transform:translateX(-130%) skewX(-14deg);animation:sweep 10s ease-in-out infinite;pointer-events:none}@keyframes sweep{0%,45%{transform:translateX(-130%) skewX(-14deg)}85%,100%{transform:translateX(330%) skewX(-14deg)}}
+.hero h1 i{background:linear-gradient(100deg,#a97f45 38%,#f0d6a3 50%,#a97f45 62%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .12em .12em 0;animation:glint 7s ease-in-out infinite}
+#rest{position:absolute;right:12px;top:12px;width:44px;height:44px;border:0;border-radius:50%;background:#17120f66;color:#fff;display:grid;place-items:center}#rest svg{width:14px;fill:currentColor}.live.held *{animation-play-state:paused!important}
+@media(max-width:820px){.live{height:400px;min-height:0}}
+@media(prefers-reduced-motion:reduce){#rest{display:none}.hero h1 i{color:#a97f45;background:none}}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px clamp(28px,5vw,72px);margin-top:36px}.faq h2{font-size:32px;margin-bottom:12px}.faq details p+p{margin-top:8px}.find{max-width:520px;margin-top:28px}.still{margin-top:56px;padding:34px;background:var(--blush);display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}.still h2{font-size:32px}
+@media(max-width:820px){.faq{grid-template-columns:1fr;gap:34px}}
+</style>
+<style>
+/* Two ways to order */
+.ways{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px}.ways h3{font-size:clamp(32px,3.4vw,42px);margin-bottom:26px}.ways .kick{margin:0 0 8px}
+.wa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,290px);gap:36px;padding:44px 40px 0 44px;background:radial-gradient(circle at 85% 20%,#4a3625,#211a16 55%,#17120f);color:#fff;overflow:hidden}.wa .kick{color:#e3bd82}.wtext{padding-bottom:44px}
+.way{list-style:none;margin:0;padding:0}.way li{display:flex;gap:18px;position:relative;padding-bottom:22px}.way li:not(:last-child)::before{content:"";position:absolute;left:21px;top:46px;bottom:2px;border-left:2px dotted #b38a51}.way span{flex:none;width:44px;height:44px;border:1px solid #b38a51;border-radius:50%;display:grid;place-items:center;color:#b38a51}.ways svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.way h4{font-size:17px;color:inherit;margin:0 0 2px}.way p{font-size:15px;color:var(--soft)}.wa .way p{color:#cfc2b3}.wa .way span{color:#e3bd82}.ways .acts{margin-top:8px}
+.btn.ghost{background:none;border-color:#ffffff66;color:#fff}.btn.ghost:hover{background:#fff;color:var(--deep);border-color:#fff}
+.phone{align-self:end;background:#efe6d8;color:var(--ink);border:9px solid #0c0907;border-bottom:0;border-radius:34px 34px 0 0;box-shadow:0 -6px 50px #b38a5140;overflow:hidden;min-height:470px;display:flex;flex-direction:column}@media(min-width:701px){.phone{min-height:590px}.chat{flex:1;justify-content:space-evenly;font-size:15px}}
+.ptop{display:flex;gap:10px;align-items:center;background:var(--sun);color:var(--deep);padding:16px 14px 12px;font-size:15px;font-weight:600;line-height:1.25}.ptop b{width:36px;height:36px;border-radius:50%;background:var(--deep);color:#e3bd82;display:grid;place-items:center;font:600 20px 'Cormorant Garamond',Georgia,serif}.ptop small,.thumb small{display:block;font-weight:400;font-size:13px}
+.chat{display:flex;flex-direction:column;gap:9px;padding:14px 12px 22px;font-size:14px;line-height:1.4}.chat>div{max-width:88%;padding:9px 12px;border-radius:14px}.chat .me{align-self:end;background:#f7ddab;border-bottom-right-radius:3px}.chat .us{align-self:start;background:#fff;border-bottom-left-radius:3px}
+.thumb{display:flex;gap:9px;align-items:center;background:#fff8e9;border-radius:9px;padding:6px;margin-bottom:7px;font-weight:600}.thumb i{flex:none;width:48px;height:48px;border-radius:6px;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;transform:scale(4.5);transform-origin:51% 61%}
+.dots{align-self:start;background:#fff;display:flex;gap:5px}.dots i{width:7px;height:7px;border-radius:50%;background:#a08f7c;animation:bob 1.3s ease-in-out 6}.dots i:nth-child(2){animation-delay:.18s}.dots i:nth-child(3){animation-delay:.36s}@keyframes bob{30%{transform:translateY(-5px)}}
+.store{background:#fff;border:1px solid #e3d8c8;display:flex;flex-direction:column}.spic{position:relative;height:230px;overflow:hidden}.spic img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}.status{position:absolute;left:18px;bottom:18px;background:#fff;color:var(--ink);padding:8px 14px 8px 30px;border-radius:20px;font-size:14px;font-weight:500}.status::before{content:"";position:absolute;left:13px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#a08f7c}.status.on::before{background:#1f9d5b;box-shadow:0 0 0 4px #1f9d5b33}
+.stext{padding:30px 32px 34px;display:flex;flex-direction:column;flex:1}.stext dl{margin:2px 0 18px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:8px}.stext dl div{display:flex;gap:12px;align-items:center;font-size:15px}.stext dl svg{color:var(--gold);flex:none}.stext dd{margin:0}.stext .acts{margin-top:auto}.stext .btn{flex:1 1 150px;padding:0 12px}
+@media(max-width:1080px){.ways{grid-template-columns:1fr}.store{flex-direction:row}.spic{height:auto;flex:0 0 42%}}
+@media(max-width:700px){.wa{grid-template-columns:1fr;padding:32px 22px 0;gap:10px}.wtext{padding-bottom:20px}.phone{width:min(290px,100%);margin:auto}.store{flex-direction:column}.spic{height:230px;flex:none}.stext{padding:26px 22px 28px}}
+</style>
+<style>
+/* Larger opening photo and the four promises */
+.hero{grid-template-columns:minmax(0,1fr) min(54%,860px);min-height:0;overflow:clip}
+.hero>.live{padding:0;max-width:none;align-self:start;min-height:0;aspect-ratio:1200/1798}.hero>div:not(.live){position:sticky;top:69px;align-self:start;min-height:min(calc(100svh - 120px),900px);display:flex;flex-direction:column;justify-content:center}.hero h1{font-size:clamp(50px,5.600vw,90px);line-height:.98}.hero h1 i{display:block}
+.pulse{opacity:0;transform-box:fill-box;transform-origin:center;animation:pulse 7s ease-in-out infinite}@keyframes pulse{0%,48%,100%{opacity:0;transform:scale(.5)}66%{opacity:.75;transform:scale(1)}}
+
+
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0}.hero>.live{order:-1;height:auto;min-height:0}.hero h1 i{display:inline}.hero>div:not(.live){padding-top:32px;position:static;min-height:0}}
+</style>
+<style>
+/* Promise band: the words stay still and each icon moves in turn, one after another every six seconds */
+.vows{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-evenly;background:linear-gradient(90deg,#ecdcc0,#f7eedd 50%,#ecdcc0);border-block:1px solid #cfb083;padding:0 2vw}
+.vow{display:flex;align-items:center;gap:14px;padding:14px 10px}.vow svg{flex:none;width:42px;height:42px;fill:none;stroke:#7d5a29;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round;overflow:visible}.vow .tint{fill:#d9b377;stroke:none}.vow h3{font-size:23px;font-weight:600;line-height:1.15}.vow p{font-size:14px;line-height:1.35;color:#6b5a45}
+.mv{transform-box:fill-box;transform-origin:center;animation:6s ease-in-out var(--d) infinite}.turn{animation-name:turn}.rise{animation-name:lift}.swing{transform-origin:50% 0;animation-name:swing}.lid{transform-origin:0 100%;animation-name:lid}
+.spark{fill:#fffaf0;stroke:#b9812f;stroke-width:.7;opacity:0;transform-box:fill-box;transform-origin:center;animation:spark 6s ease-in-out var(--d) infinite}
+@keyframes turn{0%,34%,100%{transform:none}9%{transform:scaleX(.15)}18%{transform:scaleX(1.08)}26%{transform:scale(1.04)}}
+@keyframes lift{0%,38%,100%{transform:none}12%{transform:translateY(-4px) scaleX(.3)}21%{transform:translateY(-4px)}}
+@keyframes swing{0%,42%,100%{transform:none}8%{transform:rotate(11deg)}17%{transform:rotate(-9deg)}26%{transform:rotate(5deg)}34%{transform:rotate(-2deg)}}
+@keyframes lid{0%,40%,100%{transform:none}11%,27%{transform:translateY(-5px) rotate(-13deg)}}
+@keyframes spark{0%,10%,40%,100%{opacity:0;transform:scale(.2)}20%{opacity:1;transform:scale(1.15) rotate(45deg)}30%{opacity:.9;transform:scale(.8) rotate(80deg)}}
+.hero:has(.live.held)+.vows *{animation-play-state:paused!important}
+@media(max-width:1180px){.vows{grid-template-columns:1fr 1fr;justify-content:stretch;padding:6px 3vw}}
+@media(max-width:600px){.vows{padding:6px 8px}.vow{gap:10px;padding:10px 6px}.vow svg{width:34px;height:34px}.vow h3{font-size:19px}.vow p{font-size:13px}}
+</style>
+<style>
+/* Reviews: a compact slider that glides by itself */
+.revs{background:#f2e8d7;padding:46px 0 34px;border-block:1px solid #e2d2b6}.rhead{max-width:1240px;margin:0 auto 20px;padding:0 max(2vw,16px);display:flex;align-items:end;justify-content:space-between;gap:16px}.revs .kick{margin:0 0 4px;font-size:13px}.revs h2{font-size:clamp(28px,3vw,36px);text-align:left;margin:0}.revs sup{font-size:.55em;color:var(--gold);margin-left:3px}
+.rnav{display:flex;gap:6px}.rnav button{width:44px;height:44px;border:1px solid #cdb489;border-radius:50%;background:none;color:#6b4f25;font-size:17px;display:grid;place-items:center;transition:.2s}.rnav button:hover{background:var(--deep);border-color:var(--deep);color:#fff}.rnav svg{width:13px;fill:currentColor}
+.rrail{display:flex;overflow-x:auto;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#0000,#000 4%,#000 96%,#0000);mask:linear-gradient(90deg,#0000,#000 4%,#000 96%,#0000);padding:4px 0 10px}.rrail::-webkit-scrollbar{display:none}.rset{display:flex;flex:none;gap:16px;padding-right:16px}
+.rev{width:290px;flex:none;background:#fff;border:1px solid #e9dcc5;border-radius:10px;padding:18px 18px 15px;display:flex;flex-direction:column;box-shadow:0 2px 10px #5a3f1410}.st{color:#c08a34;font-size:15px;letter-spacing:1.500px;line-height:1}.st i{color:#e4d8c4;font-style:normal}.rev blockquote{margin:11px 0 15px;font:400 14.500px/1.55 "DM Sans",system-ui,sans-serif;color:#3b2f27;flex:1}
+.who{display:flex;align-items:center;gap:10px}.face{width:46px;height:46px;flex:none;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 3px #d9bd8c}.who figcaption{font-size:13px;color:var(--soft);line-height:1.35}.who strong{display:block;color:var(--ink);font-size:14px;font-weight:600}.rtop{display:flex;align-items:center;justify-content:space-between}.rtop span{font-size:13px;color:#6b4f25;background:#f7eedd;border-radius:10px;padding:3px 9px;text-align:center;line-height:1.25}
+.ask{max-width:1240px;margin:14px auto 0;padding:0 max(2vw,16px);display:flex;flex-wrap:wrap;gap:6px 26px;justify-content:space-between;align-items:center;font-size:14px}.ask a{color:#6b4f25;font-weight:600;text-underline-offset:4px;padding:10px 0}.fine{color:var(--soft)}
+@media(max-width:600px){.revs{padding:34px 0 24px}.rev{width:268px}.rnav button{width:40px;height:40px}}
+</style>
+<style>
+/* Logo */
+header .logo{display:inline-flex;align-items:center;gap:9px}header .logo img{height:64px;width:auto;margin:-9px 0}
+.hlogo{width:clamp(150px,15vw,230px);height:auto;margin:0 0 22px -6px}.flogo{width:190px;height:auto;margin:-6px 0 16px}
+.ptop b{background:#fffdfa!important}.ptop b img{width:30px;height:auto}
+@media(max-width:820px){header .logo img{height:auto;width:min(52vw,250px)}.hlogo{width:150px;margin-bottom:16px}}
+</style>
+<main id="view" tabindex="-1" style="outline:0;min-height:60vh"></main>
+
+<style>
+footer{background:var(--deep);color:#c9bdb0}footer .in{display:grid;grid-template-columns:1.6fr 1.1fr 1.4fr 1fr;gap:32px}footer{padding-bottom:96px!important}footer li a{overflow-wrap:anywhere}#wa{position:fixed;right:18px;bottom:18px;z-index:7;background:#146c43;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:500;box-shadow:0 4px 14px #0003}#wa:hover{background:#0f5334}footer h3{color:#fff;margin-bottom:10px}footer li a{display:inline-block;padding:6px 0;text-decoration:none}footer a:hover{text-decoration:underline}
+@media(max-width:760px){footer .in{grid-template-columns:1fr 1fr}footer .in>:first-child{grid-column:1/-1}}@media(max-width:440px){footer .in{grid-template-columns:1fr}}
+#shade{position:fixed;inset:0;background:#17120fa0;z-index:10;border:0;width:100%;display:none}#shade.open{display:block}
+#bag{position:fixed;inset:0 0 0 auto;width:min(410px,100%);background:#fff;z-index:11;padding:20px;display:flex;flex-direction:column;transform:translateX(105%);visibility:hidden;transition:.25s}#bag.open{transform:none;visibility:visible}
+#lines{flex:1;overflow-y:auto}.line{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.line img{width:76px;height:76px;object-fit:cover}
+#toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--deep);color:#fff;padding:12px 20px;border-radius:4px;z-index:12;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw}#toast.show{opacity:1}
+</style>
+<footer class="band"><div class="in">
+  <div><img class="flogo" src="photos/logo.webp" alt="K Jewelleries" width="789" height="919"><p>Jewellery of Nepali traditions, for weddings, festivals and every day.</p><p style="margin-top:14px"><strong style="color:#fff;font-weight:500">Made by Karuna Bhusal</strong><br>An MBA Digital Marketing project.<br>Prices and reviews are samples.</p></div>
+  <div><h3>Visit us</h3><p>Traffic Chowk, Butwal<br>Rupandehi, Nepal<br>Daily, 10 am to 7 pm</p></div>
+  <div><h3>Contact us</h3><ul><li><a href="https://wa.me/9779869589922" target="_blank" rel="noopener">WhatsApp: +977 9869589922</a><li><a href="tel:+97771500000">Phone: 071-500000</a><li><a href="mailto:karunabhusal21@gmail.com">karunabhusal21@gmail.com</a></ul></div>
+  <div><h3>Explore</h3><ul><li><a href="#shop">Shop</a><li><a href="#guide">Jewellery guide</a><li><a href="#ring-size">Ring size</a><li><a href="#story">Our story</a><li><a href="#help">Delivery and returns</a></ul></div>
+</div></footer>
+<a id="wa" href="https://wa.me/9779869589922" target="_blank" rel="noopener">WhatsApp us</a>
+
+<button id="shade" aria-label="Close bag"></button>
+<aside id="bag" role="dialog" aria-label="Your bag"><div class="row"><h2 style="font-size:28px">Your bag</h2><button class="ic" id="closeBag" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="lines"></div><div id="bagEnd"></div></aside>
+<div id="toast" role="status"></div>
+
+<script>
+{
+// ---------- Settings: change these to update the whole shop ----------
+const SHOP = {
+  name: 'K Jewelleries',
+  whatsapp: '9779869589922',  // country code and number, digits only
+  payments: ['Cash on delivery', 'Mobile wallet', 'Bank transfer'],
+  returnDays: 7
+};
+
+// ---------- Catalogue: [name, category, occasions, price, short line, description, photo file] ----------
+const ITEMS = [
+  ['Lattice Necklace Set', 'Jewellery sets', ['wedding', 'dashain-tihar'], 9800, 'Gold-tone collar with drop earrings', 'A collar of tiny beads woven into a lattice, with long drop earrings to match. It sits flat on the collarbone and suits a plain neckline.', 'lattice'],
+  ['Floral Bridal Set', 'Jewellery sets', ['wedding'], 14500, 'Layered flower pendant and earrings', 'A large openwork flower on a beaded chain, with a pair of smaller flowers for the ears. Order early if you have a wedding date.', 'bridal'],
+  ['Oval Halo Ring', 'Rings', ['wedding', 'teej'], 3200, 'Clear oval stone in a bright frame', 'An oval stone with a ring of small stones around it and more along the band. It looks best on its own.', 'oval'],
+  ['Flower Cocktail Ring', 'Rings', ['teej', 'dashain-tihar'], 2450, 'Wide petals set with small stones', 'A wide flower of stone-set petals on a split band. One ring is enough for the whole outfit.', 'flower'],
+  ['Petal Pendant Layers', 'Necklaces', ['everyday'], 2300, 'Beaded choker with a fine pendant', 'Two necklaces worn together: a short beaded chain and a longer one with a small oval drop.', 'petal'],
+  ['Twisted Hoops', 'Earrings', ['teej', 'everyday'], 1650, 'Chunky rope-twist hoops', 'Full hoops with a rope twist that catches the light from every side.', 'twist'],
+  ['Paisley Bangle', 'Bracelets', ['wedding', 'teej'], 3600, 'Paisley links set with small stones', 'A row of paisley shapes edged with small stones. Good alone, and better stacked with glass bangles.', 'paisley'],
+  ['Heart Cord Bracelet', 'Bracelets', ['dashain-tihar', 'everyday'], 1290, 'Braided cord with a stone-set heart', 'A soft braided cord with an open heart. The sliding knot fits most wrists, so it is an easy gift for Bhai Tika.', 'cord'],
+  ['Blue Stone Layers', 'Necklaces', ['dashain-tihar'], 2750, 'Faceted blue drop over a crescent', 'A faceted blue stone on a short chain, above a stone-set crescent on a longer one.', 'layers'],
+  ['Circle Link Necklace', 'Necklaces', ['everyday'], 1990, 'Open ring on a double chain', 'One open ring held by two rows of chain. Plain, modern and easy to wear with a shirt.', 'ringchain'],
+  ['Couple Bands', 'Rings', ['wedding'], 3900, 'Two matching brushed bands', 'A pair of bands with a brushed finish. Pick one size here and give the second in the order note.', 'couple'],
+  ['Blue Stone Chandeliers', 'Earrings', ['teej', 'wedding'], 2600, 'Statement drops with a blue centre', 'Large round drops with clear stones around a deep blue centre. Best with hair tied back.', 'chandelier'],
+  ['Two-tone Vintage Ring', 'Rings', ['wedding', 'dashain-tihar'], 3450, 'Round stone in a rose-tone frame', 'A round stone in a beaded rose-tone frame, on a silver-tone split band. An older style, kept crisp.', 'vintage'],
+  ['Sparkle Round Studs', 'Earrings', ['everyday', 'dashain-tihar'], 1150, 'Round studs filled with small stones', 'Flat round studs covered in small stones. They are bright, but they stay close to the ear.', 'studs'],
+  ['Bold Link Bracelet', 'Bracelets', ['everyday'], 1750, 'Large polished links', 'Large polished links with an extender chain, so it can sit loose or snug.', 'links'],
+  ['Blue Heart Drops', 'Earrings', ['everyday', 'dashain-tihar'], 990, 'Small blue hearts on gold-tone hooks', 'Two faceted blue hearts that swing from simple hooks. Light enough for a whole day.', 'bluehearts'],
+  ['Bead Chain Set', 'Jewellery sets', ['everyday', 'teej'], 2850, 'Three-strand chain with small hoops', 'Three fine strands dotted with beads, and a pair of small hoops to match.', 'beadset'],
+  ['Linked Circles Bracelet', 'Bracelets', ['everyday'], 1350, 'Two joined rings on a fine chain', 'Two small rings joined together on a very fine chain. A quiet gift for a sister or a friend.', 'circles'],
+  ['Serpent Hoops', 'Earrings', ['everyday'], 1850, 'Scaled silver-tone hoops', 'A scaled serpent curled into a hoop, with a dark finish that shows the detail.', 'serpent'],
+  ['Festive Mix Set', 'Jewellery sets', ['dashain-tihar', 'teej'], 3300, 'Shell earrings with a chunky chain', 'Stone-set shell earrings with a heavy chain. Wear them together, or split them across the festival days.', 'festive']
+].map(([name, cat, occ, price, line, text, photo]) => ({ id: name.toLowerCase().replace(/ /g, '-'), name, cat, occ, price, line, text, photo }));
+const OCC = {
+  'wedding': ['Wedding', 'For the couple and their families', 'bridal'],
+  'teej': ['Teej', 'Bold pieces to wear with red', 'oval'],
+  'dashain-tihar': ['Dashain and Tihar', 'Gifts that go with a blessing', 'lattice'],
+  'everyday': ['Everyday', 'Light pieces for any outfit', 'circles']
+};
+const GUIDE = [ // [name, photo file, photo description, text, occasion to link to]
+  ['Tilhari', 'tilhari', 'Three tilhari: patterned gold cylinders on dark green, green and red bead strands', 'A patterned gold cylinder worn at the centre of thick bead strands. In many Nepali communities it is a sign of marriage.', 'wedding'],
+  ['Pote', 'pote', 'A long pote necklace made of many strands of shiny green beads', 'Many fine strands of small glass beads worn together. Red is closely linked with marriage, and green is often seen at Teej.', 'teej'],
+  ['Naugedi', 'naugedi', 'A naugedi necklace with gold beads between bundles of dark green beads', 'Gold beads spaced between bundles of fine glass beads. “Nau” means nine in Nepali, and the necklace is known for its nine gold beads.', 'dashain-tihar'],
+  ['Jhumka', 'jhumka', 'A hand holding a pair of two-tier gold jhumka earrings', 'Bell-shaped earrings that hang from a decorated stud, sometimes in two tiers. They are worn across South Asia and swing as you move.', 'teej']
+];
+const STORIES = [ // parts: [name, what it is], listed under the photo
+  { name: 'Tilhari', nepali: 'तिलहरी', photo: 'tilhari', alt: 'Three tilhari on dark green, green and red bead strands', line: 'The gold that says “married” without a word.',
+    points: [['globe', 'Where it began', 'Made to be threaded onto pote, so the two have always belonged together. Nobody seems to have recorded who made the first one.'], ['heart', 'What it means', 'The sign of a married woman in many Hindu families, much like a ring or a mangalsutra.'], ['star', 'The seven lifetimes', 'Some say its ridges stand for seven lifetimes together. Others say it brings luck and a long life to a husband.']],
+    parts: [['Gold cylinder', 'Hollow, patterned and worked in raised ridges'], ['Red ends', 'Hold the strands tight on each side'], ['Bead strands', 'Dozens of them, usually red or green']],
+    facts: [['Given', 'At the wedding'], ['Worn', 'Weddings, Teej and family ceremonies'], ['Ask for', 'Chhadke tilhari, the long style brides love']], shop: 'wedding' },
+  { name: 'Pote', nepali: 'पोते', photo: 'pote', alt: 'A long necklace of shiny green pote beads', line: 'Small glass beads that crossed a continent.',
+    points: [['globe', 'Where it began', 'Scholars trace the beads to Muslim traders who settled in Kathmandu in the time of the Malla kings.'], ['heart', 'What it means', 'Marriage and good fortune. Many younger women now wear it simply because they love it.'], ['star', 'A market 350 years old', 'At Indra Chowk, many Muslim families still string necklaces for Hindu brides while they wait.']],
+    parts: [['Glass beads', 'Tiny tubes that flash as they move'], ['Many strands', 'Worn loose, so they drape and sway'], ['The lowest point', 'Where a tilhari would sit, if one were added']],
+    facts: [['Given', 'Placed around the bride’s neck by the groom'], ['Worn', 'Every day, or in full for Teej'], ['Lucky colours', 'Red and green']], shop: 'teej' },
+  { name: 'Naugedi', nepali: 'नौगेडी', photo: 'naugedi', alt: 'A naugedi with gold beads between bundles of dark green beads', line: 'Nine gold beads, and a promise between them.',
+    points: [['globe', 'Where it began', 'The name describes it: nau is nine, gedi are the beads. Little was written down, so its history lives with families and goldsmiths.'], ['heart', 'What it means', 'A sign of marriage, often given by the groom to the bride.'], ['star', 'How to recognise it', 'Nine gold beads, with a bundle of fine glass pote between each one.']],
+    parts: [['Gold beads', 'Nine in all, which give it its name'], ['Pote bundles', 'Fine glass beads gathered between the gold'], ['The sides', 'The pattern continues up towards the clasp']],
+    facts: [['Given', 'By the groom, to the bride'], ['Worn', 'Dashain, Tihar, Teej and weddings'], ['Goes with', 'A tilhari, layered below it']], shop: 'dashain-tihar' },
+  { name: 'Jhumka', nepali: 'झुम्का', photo: 'jhumka', alt: 'A hand holding a pair of two-tier gold jhumka', line: 'Made to move when you do.',
+    points: [['globe', 'Where it began', 'Usually traced to bell shapes carved on temple sculptures in South India, from the time of the Chola kings.'], ['heart', 'What it means', 'Celebration, not marriage. It belongs to anyone who feels like dressing up.'], ['star', 'The ear flower', 'Mughal-period jewellers joined the bell to a flower-shaped stud called a karnaphool. You can still see it at the top.']],
+    parts: [['Ear flower', 'The round stud, called a karnaphool'], ['Upper bell', 'The dome that gives the jhumka its shape'], ['Second tier', 'A smaller bell below, for more swing']],
+    facts: [['Given', 'To anyone, at any age'], ['Worn', 'Teej, Tihar, parties and dancing'], ['Best with', 'Hair tied back']], shop: 'teej' }
+];
+function tale(n) {
+  const h = STORIES[n];
+  return `<article class="tale"><figure><div class="tpic"><img src="photos/${h.photo}.jpg" alt="${h.alt}"></div><ul class="part">${h.parts.map(q => `<li><strong>${q[0]}</strong> ${q[1]}</li>`).join('')}</ul></figure><div class="ttext"><p class="nep" lang="ne">${h.nepali}</p><h3>${h.name}</h3><p class="lead">${h.line}</p><ul class="points">${h.points.map(q => `<li><span>${icon(q[0])}</span><div><h4>${q[1]}</h4><p>${q[2]}</p></div></li>`).join('')}</ul><dl>${h.facts.map(f => `<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('')}</dl><a class="btn" href="#${h.shop}">Shop ${OCC[h.shop][0]}</a></div></article>`;
+}
+let piece = 0;
+function openTale(n, focus) {
+  piece = (n + STORIES.length) % STORIES.length;
+  $('tale').innerHTML = tale(piece); $('tale').setAttribute('aria-labelledby', 'tab-' + STORIES[piece].photo);
+  document.querySelectorAll('[data-tab]').forEach((t, i) => { t.setAttribute('aria-selected', i === piece); t.tabIndex = i === piece ? 0 : -1; if (focus && i === piece) t.focus(); });
+}
+const READ = [
+  ['Marriage necklace from Nepal, Pitt Rivers Museum, Oxford', 'https://web.prm.ox.ac.uk/LGweb/body/2001_28_1.htm'],
+  ['The historical significance of Pote Bazaar, My Republica', 'https://myrepublica.nagariknetwork.com/news/the-historical-significance-of-pote-bazaar'],
+  ['Jewellery worn by Nepali women, Onlinekhabar', 'https://english.onlinekhabar.com/nepal-jewellery-women.html'],
+  ['The beloved beads of Indra Chowk, Inside Himalayas', 'https://www.insidehimalayas.com/the-beloved-beads-of-kathmandus-indra-chowk/'],
+  ['The evolution of the jhumka, Natural Diamonds', 'https://naturaldiamonds.com/in/style-innovation/history-of-jhumka-earrings']
+];
+const img = (f, alt = '') => `<img src="photos/${f}.jpg" alt="${alt}" width="900" height="900">`;
+
+// ---------- State, kept in this browser only ----------
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const npr = n => 'NPR ' + n.toLocaleString('en-IN');
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const find = id => ITEMS.find(p => p.id === id);
+let bag = load('karuna-bag', []).filter(l => find(l.id));
+let saved = load('karuna-saved', []).filter(find);
+let drafts = {}; try { drafts = JSON.parse(sessionStorage.getItem('karuna-form')) || {}; } catch {}
+let filter = { cat: 'All', q: '', sort: 'featured' }, qty = 1, order = null;
+const total = () => bag.reduce((t, l) => t + find(l.id).price * l.qty, 0);
+
+// ---------- Shared pieces ----------
+const HEART = '<svg viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4.300 4.300 0 0 1 8-2 4.300 4.300 0 0 1 8 2c0 6-8 11-8 11z"/></svg>';
+const save = p => `<button class="heart" data-save="${p.id}" aria-pressed="${saved.includes(p.id)}" aria-label="Save ${p.name}">${HEART}</button>`;
+const card = p => `<article class="card"><a href="#${p.id}"><div class="pic">${img(p.photo)}</div><h3>${p.name}</h3><p>${p.line}</p><strong>${npr(p.price)}</strong></a>${p.cat === 'Rings' ? `<a class="btn alt" style="flex:none" href="#${p.id}">Choose size</a>` : `<button class="btn alt" data-add="${p.id}">Add to bag</button>`}${save(p)}</article>`;
+const page = (title, lead, body) => `<section class="band"><div class="in"><h1>${title}</h1>${lead ? `<p class="soft" style="margin-top:14px;font-size:18px">${lead}</p>` : ''}${body}</div></section>`;
+const SIZES = [5, 6, 7, 8, 9, 10, 11, 12];
+const field = (id, label, attrs = '', tag = 'input') => `<label for="${id}">${label}<${tag} id="${id}" ${attrs} ${tag === 'input' ? `value="${esc(drafts[id] || '')}">` : `>${esc(drafts[id] || '')}</${tag}>`}</label>`;
+const faq = a => a.map(([q, t]) => `<details><summary>${q}</summary><p>${t}</p></details>`).join('');
+
+const question = () => `Hello ${SHOP.name},\n${(drafts.cMsg || '').trim() || 'I have a question about your jewellery.'}\n${(drafts.cName || '').trim()}`.trim();
+const ask = () => `https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent(question())}`;
+
+// ---------- Living photo: light, sparkles and gold dust drawn over the necklace ----------
+// Coordinates run from 0 to 900 across and 0 to 1348 down photos/hero.jpg.
+const glintStar = (x, y, q) => `<path class="spark" d="M${x} ${y - q}Q${x} ${y} ${x + q} ${y}Q${x} ${y} ${x} ${y + q}Q${x} ${y} ${x - q} ${y}Q${x} ${y} ${x} ${y - q}z"/>`;
+const VOWS = [ // [animated icon, title, line]. Parts with class "mv" are the ones that move
+  ['<g class="mv turn"><path class="tint" d="M10 9h20l6 9-16 18L4 18z"/><path d="M10 9h20l6 9-16 18L4 18zM4 18h32M10 9l4.500 9L20 9l5.500 9L30 9M14.500 18L20 36l5.500-18"/></g>' + glintStar(33, 8, 7), 'Premium quality', 'Careful finishing on every piece'],
+  ['<g class="mv rise"><path class="tint" d="M20 4l6 6-6 8-6-8z"/><path d="M20 4l6 6-6 8-6-8zM14 10h12"/></g><path d="M4 26l6-4h9c3.600 0 3.600 5 0 5h-5M19 27h3l9-5.500c3-1.700 5.300 1.800 2.700 3.900L24 33.500c-1 .7-2 1-3.200 1H10l-3 2H4z"/>' + glintStar(31, 8, 5), 'Handmade work', 'Shaped and finished by hand'],
+  ['<g class="mv swing"><path d="M5 5c0 11 3 19 8 23M35 5c0 11-3 19-8 23M10 5c0 8 1.500 14 5 19M30 5c0 8-1.500 14-5 19"/><rect class="tint" x="13" y="24" width="14" height="8" rx="2"/><rect x="13" y="24" width="14" height="8" rx="2"/><path d="M17.700 24v8M22.300 24v8M20 32v3"/><circle cx="20" cy="36.500" r="1.500"/></g>' + glintStar(29, 24, 6), 'Nepali designs', 'Inspired by our own traditions'],
+  ['<path class="tint" d="M7 19h26v16H7z"/><path d="M7 19h26v16H7zM17 19v16M23 19v16"/>' + glintStar(20, 14, 7) + '<g class="mv lid"><path fill="#f7eedd" d="M5 13h30v6H5z"/><path d="M17 13v6M23 13v6M20 13c-7 0-10-2.500-9-6s7-2 9 6zM20 13c7 0 10-2.500 9-6s-7-2-9 6z"/></g>', 'Gift packaging', 'Boxed beautifully, with your note']
+];
+function livePhoto() {
+  const choker = 'M391 409C396 462 418 486 474 476C560 456 690 334 776 254', long = 'M394 464C398 544 414 596 432 622C530 586 690 444 792 266';
+  const stars = [[452, 478, 14], [473, 476, 9], [515, 459, 11], [541, 446, 8], [586, 412, 10], [655, 359, 9], [640, 474, 8], [611, 394, 12], [700, 322, 11], [431, 640, 17], [565, 546, 9], [690, 424, 10], [402, 446, 9], [218, 1090, 8], [364, 1229, 9]];
+  const dust = [[120, 644], [210, 524], [300, 744], [380, 834], [520, 784], [610, 654], [700, 744], [800, 604], [860, 494], [80, 474], [160, 864], [460, 924], [660, 884], [840, 784], [270, 394], [750, 524], [120, 1000], [420, 1020], [700, 1060]];
+  const star = (x, y, q) => `M${x} ${y - q}Q${x} ${y} ${x + q} ${y}Q${x} ${y} ${x} ${y + q}Q${x} ${y} ${x - q} ${y}Q${x} ${y} ${x} ${y - q}z`;
+  return `<div class="live"><svg viewBox="0 0 900 1348" preserveAspectRatio="xMidYMin slice" role="img" aria-label="A woman wearing a beaded choker and a fine pendant necklace"><defs><radialGradient id="halo"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".3" stop-color="#ffe2a0" stop-opacity=".5"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient></defs><image href="photos/hero.jpg" width="900" height="1348"/>${[choker, long].map((d, i) => Array.from({ length: 9 }, (_, n) => `<g class="comet" style="offset-path:path('${d}');animation-delay:${(i * 3.4 + n * .07).toFixed(2)}s;--o:${(1 - n * .1).toFixed(1)}"><circle r="${n ? 20 - n * 1.7 : 32}" fill="url(#halo)"/>${n ? '' : `<path d="${star(0, 0, 16)}" fill="#fff"/>`}</g>`).join('')).join('')}<circle class="pulse" cx="430" cy="644" r="120" fill="url(#halo)"/>${stars.map(([x, y, q], i) => `<g class="star" style="animation-delay:${(i * 1.37 % 5.5).toFixed(2)}s"><circle cx="${x}" cy="${y}" r="${q * 3}" fill="url(#halo)"/><path d="${star(x, y, q * 2.5)}" fill="#fff"/></g>`).join('')}${dust.map(([x, y], i) => `<circle class="dust" cx="${x}" cy="${y}" r="${[9, 15, 24, 38][i % 4]}" fill="url(#halo)" style="animation-delay:${(i * 1.7 % 11).toFixed(1)}s"/>`).join('')}</svg><div class="sweep"></div><button id="rest" aria-label="Pause animation"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h2.500v10H4zM9.500 3H12v10H9.500z"/></svg></button></div>`;
+}
+
+// ---------- Reviews ----------
+// Every card below is a SAMPLE. When a real customer agrees to be quoted, replace one:
+//   { topic: 'Design', name: 'Their name', place: 'Their town', stars: 5, text: 'Their own words', sample: false }
+// The sample labels disappear by themselves once no card has sample: true.
+const REVIEWS = [
+  { topic: 'Design', name: 'Sita R.', look: 'sita', place: 'Butwal', stars: 5, text: 'I wore the Lattice Necklace Set to my cousin’s wedding and three aunties asked where I got it. It sits flat and feels light, even after a whole day.', sample: true },
+  { topic: 'Customer service', name: 'Anil K.', look: 'anil', place: 'Bhairahawa', stars: 5, text: 'I had no idea about ring sizes. They explained how to measure and waited while I checked at home. No pressure to buy, which I liked.', sample: true },
+  { topic: 'Gift packaging', name: 'Prakriti S.', look: 'prakriti', place: 'Pokhara', stars: 5, text: 'Ordered the Heart Cord Bracelet for my sister at Tihar. The box was so pretty that she kept it, and my note was written out neatly inside.', sample: true },
+  { topic: 'Quality', name: 'Manisha T.', look: 'manisha', place: 'Kathmandu', stars: 4, text: 'The Twisted Hoops have a lovely finish and they are not heavy. One star less because delivery took a day longer than I hoped.', sample: true },
+  { topic: 'Collection', name: 'Rojina G.', look: 'rojina', place: 'Tansen', stars: 5, text: 'Nice to see Teej, Dashain and wedding pieces sorted separately. I found earrings for my red sari in about five minutes.', sample: true },
+  { topic: 'Ordering', name: 'Bikash P.', look: 'bikash', place: 'Chitwan', stars: 5, text: 'The order message was already written for me, so I just pressed send on WhatsApp. They replied with a photo of the actual ring.', sample: true }
+];
+// Illustrated portraits, drawn for these samples. For a real review, add photo: 'photos/name.jpg' (with permission).
+const LOOKS = {
+  sita: { bg: ['#f3c9a5', '#d98d62'], skin: '#d9a074', hair: '#1f1411', top: '#b3202f', trim: '#e7b64a', back: '<path d="M17 30C15 12 24 8 32 8s17 4 15 22c0 9 2 15 3 20H14c1-5 3-11 3-20z"/>', front: '<path d="M20 27c0-10 5-14 12-15-2 6-7 9-12 15zM44 27c0-10-5-14-12-15 2 6 7 9 12 15z"/>', extra: '<circle cx="32" cy="20.500" r="1.300" fill="#b3202f"/><path d="M19.500 33l-2 4.500h4zM44.500 33l-2 4.500h4z" fill="#e7b64a"/>' },
+  anil: { bg: ['#b9cfd6', '#6f95a3'], skin: '#c68a5d', hair: '#1a1412', top: '#f3efe6', trim: '#cfd6d8', back: '', front: '<path d="M19 27c-2-12 4-18 13-18 10 0 15 6 13 18-1-5-3-8-5-9-5 2-12 2-16 0-2 1-4 4-5 9z"/><path d="M20.500 32c0 11 5 15 11.500 15s11.500-4 11.500-15c-1 4-3 5.500-5 5.500-3-1.500-10-1.500-13 0-2 0-4-1.500-5-5.500zM28 40.500q4 2.500 8 0-4-1.500-8 0z" fill-rule="evenodd" opacity=".92"/>', extra: '' },
+  prakriti: { bg: ['#cfe0c2', '#87a878'], skin: '#e3b088', hair: '#2b1a14', top: '#2f6b57', trim: '#e9d3a0', back: '<circle cx="32" cy="8.500" r="7.500"/><path d="M18 30C16 15 23 10 32 10s16 5 14 20z"/>', front: '<path d="M19.500 27c1-9 6-12 12.500-12s11.500 3 12.500 12c-3-6-7-8-10-9-4 4-10 5-15 9z"/>', extra: '<g fill="#f6efe0"><circle cx="39" cy="6" r="2.200"/><circle cx="42" cy="9" r="2.200"/><circle cx="38.500" cy="10" r="2.200"/></g><circle cx="40.300" cy="8.300" r="1.300" fill="#e7b64a"/><circle cx="19.700" cy="34" r="1.300" fill="#e7b64a"/><circle cx="44.300" cy="34" r="1.300" fill="#e7b64a"/>' },
+  manisha: { bg: ['#e6d3ea', '#a98bb5'], skin: '#d39a70', hair: '#3a2118', top: '#e0a63c', trim: '#fff3d6', back: '<path d="M16 34C13 14 22 8 32 8s19 6 16 26c0 5-3 8-6 8H22c-3 0-6-3-6-8z"/>', front: '<path d="M19.500 26c0-10 5-14 12.500-14s12.500 4 12.500 14c-4-3-8-4-12.500-4s-8.500 1-12.500 4z"/>', extra: '<g fill="none" stroke="#4b2f22" stroke-width="1.200"><circle cx="27" cy="29" r="4.200"/><circle cx="37" cy="29" r="4.200"/><path d="M31.200 28.500q.8-.6 1.600 0"/></g>' },
+  rojina: { bg: ['#f6d9c9', '#cf8f86'], skin: '#dca67c', hair: '#150f0e', top: '#7a2947', trim: '#e7b64a', back: '<path d="M18 30C16 13 23 8 32 8s16 5 14 20c0 4 1 6 0 8H18z"/><path d="M43 30c5 3 5 8 3 11 3 3 2 8 0 10 1 3 0 6-2 8l-5-3c2-3 1-5 0-7 2-3 2-6 0-9 2-3 1-7 0-9z"/>', front: '<path d="M19.500 28c-1-11 4-15 11-16 8-1 14 4 14 15-3-7-8-9-13-10-2 5-7 7-12 11z"/>', extra: '<path d="M39 41.500q4 1 7.500-.5M39 51q4 1 7-.5" stroke="#e7b64a" stroke-width="1.300" fill="none"/><circle cx="19.700" cy="35" r="1.600" fill="none" stroke="#e7b64a"/>' },
+  bikash: { bg: ['#ead9b0', '#b99a55'], skin: '#b97f54', hair: '#17110f', top: '#3c4a63', trim: '#f4efe4', back: '<path d="M19 30c-1-8 0-12 2-14h22c2 2 3 6 2 14z"/>', front: '<path d="M25.500 38.500q3-2.700 6.500-1.200 3.500-1.500 6.500 1.200-3.500 1-6.500-.3-3 1.300-6.500.3z"/>', extra: '<path d="M18.500 20L23 7q9-3 17 1l5.500 12q-13-4-27 0z" fill="#a62b34"/><path d="M21 15l4-4 4 4 4-4 4 4 4-4 2.500 3.500" stroke="#f0d9a0" stroke-width="1.300" fill="none"/><path d="M18.500 20q13.500-4 27 0l-.6-2.400q-13-3.600-25.700 0z" fill="#2f4d43"/>' }
+};
+function person(v, n) {
+  if (v.photo) return `<img class="face" src="${esc(v.photo)}" alt="" width="46" height="46">`;
+  const k = Object.keys(LOOKS), key = LOOKS[v.look] ? v.look : k[n % k.length], f = LOOKS[key];
+  return `<svg class="face" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bg-${key}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${f.bg[0]}"/><stop offset="1" stop-color="${f.bg[1]}"/></linearGradient><clipPath id="cp-${key}"><circle cx="32" cy="32" r="32"/></clipPath></defs><g clip-path="url(#cp-${key})"><path d="M0 0h64v64H0z" fill="url(#bg-${key})"/><g fill="${f.hair}">${f.back}</g><path d="M6 66c1-12 9-16 18-18h16c9 2 17 6 18 18z" fill="${f.top}"/><path d="M23 48l9 9 9-9" fill="none" stroke="${f.trim}" stroke-width="2.200"/><path d="M26.500 40h11v8q-5.500 7-11 0z" fill="${f.skin}"/><path d="M26.500 42q5.500 5 11 0v3q-5.500 4.500-11 0z" fill="#000" opacity=".13"/><circle cx="19.800" cy="30" r="2.600" fill="${f.skin}"/><circle cx="44.200" cy="30" r="2.600" fill="${f.skin}"/><path d="M20 27c0-9 5-13 12-13s12 4 12 13c0 10-5.500 17-12 17s-12-7-12-17z" fill="${f.skin}"/><g fill="#e0705c" opacity=".22"><circle cx="24.500" cy="34" r="2.700"/><circle cx="39.500" cy="34" r="2.700"/></g><g fill="#2a1a14"><ellipse cx="27" cy="29" rx="1.350" ry="1.700"/><ellipse cx="37" cy="29" rx="1.350" ry="1.700"/></g><path d="M24.300 25.200q2.700-1.500 5.200-.2M34.500 25q2.500-1.300 5.200.2" stroke="${f.hair}" stroke-width="1.200" fill="none" stroke-linecap="round"/><path d="M32 30.500q-1.300 3 .5 3.300" stroke="#000" stroke-opacity=".28" fill="none" stroke-linecap="round"/><path d="M28 37.500q4 4 8 0z" fill="#fff"/><path d="M28 37.500q4 4 8 0" stroke="#8c3b33" stroke-width="1.100" fill="none" stroke-linecap="round"/><g fill="${f.hair}">${f.front}</g>${f.extra}</g></svg>`;
+}
+function reviews() {
+  const demo = REVIEWS.some(v => v.sample);
+  const one = (v, n) => `<figure class="rev"><div class="rtop"><p class="st" role="img" aria-label="${v.stars} out of 5 stars">${'★'.repeat(v.stars)}<i>${'★'.repeat(5 - v.stars)}</i></p><span>${esc(v.topic)}</span></div><blockquote>${esc(v.text)}</blockquote><div class="who">${person(v, n)}<figcaption><strong>${esc(v.name)}${v.sample ? '*' : ''}</strong>${esc(v.place)}${v.sample ? ' · Sample review' : ''}</figcaption></div></figure>`;
+  return `<section class="revs"><div class="rhead"><div><p class="kick">${demo ? 'Sample reviews' : 'In their own words'}</p><h2>Customer love${demo ? '<sup>*</sup>' : ''}</h2></div><div class="rnav"><button data-rev="-1" aria-label="Previous review">←</button><button id="revPause" aria-label="Pause moving reviews"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h2.500v10H4zM9.500 3H12v10H9.500z"/></svg></button><button data-rev="1" aria-label="Next review">→</button></div></div>
+  <div class="rrail" id="revs" tabindex="0" aria-label="Customer reviews"><div class="rset">${REVIEWS.map(one).join('')}</div><div class="rset" aria-hidden="true">${REVIEWS.map(one).join('')}</div><div class="rset" aria-hidden="true">${REVIEWS.map(one).join('')}</div></div>
+  <div class="ask">${demo ? '<p class="fine">* Example reviews written for this project. They are not from real customers.</p>' : ''}<a target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent('Namaste! I would like to share a review.\n\nWhat I bought:\nWhat I thought of it:\nYou may use my name on the website: yes / no')}">Share your review</a></div></section>`;
+}
+// The reviews glide by themselves. They wait while someone hovers, swipes or presses pause.
+let revStop = matchMedia('(prefers-reduced-motion:reduce)').matches, revWait = 0;
+function glide() {
+  const l = $('revs'); if (!l) return;
+  const width = () => l.firstElementChild.offsetWidth; let x = l.scrollLeft, last = performance.now();
+  const step = t => {
+    if (!l.isConnected) return;
+    const dt = Math.min(t - last, 50); last = t;
+    if (revStop || t < revWait || l.matches(':hover') || l.matches(':focus-visible')) x = l.scrollLeft;
+    else { x += dt * .032; l.scrollLeft = x; }
+    if (l.scrollLeft >= width() * 2 - 2) { l.scrollLeft -= width(); x = l.scrollLeft; }
+    requestAnimationFrame(step);
+  };
+  for (const e of ['touchstart', 'touchmove', 'wheel', 'pointerdown']) l.addEventListener(e, () => { revWait = performance.now() + 3500; }, { passive: true });
+  requestAnimationFrame(step);
+}
+
+// ---------- Two ways to order ----------
+const ICON = {
+  bag: 'M5 8h14l1 12H4zM9 8V6a3 3 0 0 1 6 0v2', send: 'M21 3L10 14M21 3l-7 18-4-7-7-4z', tick: 'M4 12.500l5 5L20 6.500', gift: 'M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9C7 9 7 4 9.500 4S12 9 12 9s0-5 2.500-5S17 9 12 9',
+  chat: 'M4 5h16v11H10l-5 4v-4H4z', hand: 'M12 21a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM9 3h6l2 2-5 3-5-3z', pin: 'M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z', time: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3.500 2'
+};
+Object.assign(ICON, { globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c3 3 3.500 6 3.500 9s-.5 6-3.500 9c-3-3-3.500-6-3.500-9s.5-6 3.500-9z', heart: 'M12 20S4 15 4 9a4.300 4.300 0 0 1 8-2 4.300 4.300 0 0 1 8 2c0 6-8 11-8 11z', star: 'M12 3l2.200 6.800L21 12l-6.800 2.200L12 21l-2.200-6.800L3 12l6.800-2.200z' });
+const icon = k => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[k]}"/></svg>`;
+function openNow() { // Nepal is 5 hours 45 minutes ahead of UTC. The shop opens 10 am to 7 pm.
+  const d = new Date(), m = (d.getUTCHours() * 60 + d.getUTCMinutes() + 345) % 1440;
+  return m >= 600 && m < 1140 ? [true, 'Open now, until 7 pm'] : [false, 'Closed now, opens at 10 am'];
+}
+const steps = a => `<ol class="way">${a.map(([k, t, d]) => `<li><span>${icon(k)}</span><div><h4>${t}</h4><p>${d}</p></div></li>`).join('')}</ol>`;
+function orderWays() {
+  const ring = find('oval-halo-ring'), [on, when] = openNow();
+  return `<section class="band blush"><div class="in"><div class="top mid"><p class="kick">How to order</p><h2>Two easy ways to buy</h2><p class="soft" style="margin:12px auto 0">Order from home on WhatsApp, or come and see the pieces in Butwal.</p></div>
+  <div class="ways"><article class="wa"><div class="wtext"><p class="kick">From home</p><h3>Order on WhatsApp</h3>${steps([['bag', 'Choose', 'Add pieces to your bag. They stay there if you close the page.'], ['send', 'Send', 'Fill in your details and send us the ready-written message.'], ['tick', 'Confirm', 'We reply with stock, delivery cost and payment.'], ['gift', 'Receive', 'Your order comes to your door, in a gift box with a note if you want one.']])}<div class="acts"><a class="btn sun" href="#shop">Start your order</a><a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}">Chat with us</a></div></div>
+  <div class="phone" role="img" aria-label="Example chat: a customer sends an order for a ring, and the shop replies that it is in stock"><div class="ptop"><b><img src="photos/logo-small.webp" alt=""></b><div>${SHOP.name}<small>Example chat</small></div></div><div class="chat"><div class="me"><div class="thumb"><i>${img(ring.photo)}</i><span>${ring.name}<small>Size 7 · ${npr(ring.price)}</small></span></div>Hello, I would like to order this ring.</div><div class="us">Namaste! Yes, it is in stock. Where should we deliver it?</div><div class="me">To Bhairahawa, please. Can you add a gift box?</div><div class="us">Of course. We will send the delivery cost now, and you can confirm.</div><div class="dots"><i></i><i></i><i></i></div></div></div></article>
+  <article class="store"><div class="spic">${img('lattice', 'A gold-tone necklace and earrings on a display stand')}<span class="status${on ? ' on' : ''}">${when}</span></div><div class="stext"><p class="kick">In person</p><h3>Visit us in Butwal</h3>${steps([['chat', 'Message to book a time', 'On a tight schedule? Book an appointment, so we can have your pieces ready when you arrive.'], ['pin', 'Or just walk in', 'Not in a hurry? Come by any time we are open.'], ['hand', 'See it and try it on', 'Check the size, the colour and the finish for yourself.'], ['tick', 'Take it home', 'Pay at the shop and take it with you.']])}<dl><div>${icon('pin')}<dd>Traffic Chowk, Butwal, Rupandehi, Nepal</dd></div><div>${icon('time')}<dd>Daily, 10 am to 7 pm</dd></div></dl><div class="acts"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Traffic+Chowk+Butwal+Nepal">Get directions</a><a class="btn alt" href="#contact">Contact us</a></div></div></article></div></div></section>`;
+}
+
+// ---------- Help questions, by topic ----------
+const HELP = () => [
+  ['Ordering', [
+    ['How do I place an order?', 'Add pieces to your bag, go to checkout and fill in your details. You get a ready-written message to send us on WhatsApp. We reply to confirm stock, delivery cost and payment.'],
+    ['Do I need an account?', 'No. Your bag and details stay in your own browser until you send us the message.'],
+    ['Is my order confirmed once I send the message?', 'Not yet. It is confirmed when we reply and agree the total with you. Please do not pay before that.'],
+    ['Can I change or cancel my order?', 'Message us as soon as you can. Changes are easy before the parcel leaves us. After that, it is treated as a return.'],
+    ['How early should I order for a wedding or Teej?', 'As early as you can, because these are busy times. Tell us your date in the order note and we will say honestly whether we can make it.'],
+    ['Can you make or customise a piece?', 'Send us a photo or a description on WhatsApp. We will tell you whether it is possible, what it would cost and how long it would take.']]],
+  ['Quality and materials', [
+    ['Is this real gold?', 'It depends on the piece, so please ask before you order. We will tell you the metal, the purity and the weight of the exact piece you want. “Gold-tone” in a description means the colour, not the metal.'],
+    ['Will I get a bill?', 'Ask for a written bill that shows the metal, purity, weight and price. Keep it safe, as you will need it for an exchange or a future valuation.'],
+    ['Will it look exactly like the photo?', 'Colours can shift a little between screens, and stones vary slightly. We can send you a photo or short video of the actual piece before you pay.'],
+    ['I have sensitive skin. What should I choose?', 'Tell us before you order, especially if nickel bothers you. We will check what the piece is made of, including the earring hooks or posts.']]],
+  ['Payment', [
+    ['How do I pay?', `Choose from ${SHOP.payments.join(', ').toLowerCase()} at checkout. We confirm the details with you before any money changes hands.`],
+    ['Is cash on delivery available everywhere?', 'It can depend on your area and the value of the order. Choose it at checkout and we will confirm whether we can offer it to you.'],
+    ['How do I know I am paying the right person?', 'Only use payment details sent from the WhatsApp number on this website. We will never ask for your PIN, password or one-time code.'],
+    ['Can the price change?', 'Gold and silver prices move, so a price can change before you order. The total we confirm with you on WhatsApp is the one you pay.']]],
+  ['Delivery', [
+    ['How much is delivery?', 'It depends on where you are. You get the cost with your order confirmation, before you pay.'],
+    ['How long will it take?', 'That depends on your address and whether the piece is in stock. We give you an expected date when we confirm.'],
+    ['Do you deliver outside Butwal?', 'Send us your city or district and we will check the courier options and the cost for you.'],
+    ['Can you send a gift to family in Nepal if I live abroad?', 'Yes, we can talk it through on WhatsApp. Give us their address and phone number, and write your message in the gift note.'],
+    ['Can I collect it myself?', 'Yes. Visit us at Traffic Chowk, Butwal, daily from 10 am to 7 pm. Message first so we can have it ready.']]],
+  ['Returns and exchanges', [
+    ['Can I return something?', `Yes, within ${SHOP.returnDays} days if it is unworn and in its box. Earrings cannot be returned, for hygiene reasons.`],
+    ['What if my ring does not fit?', `Ask for an exchange within ${SHOP.returnDays} days. Check your size first with the <a href="#ring-size">ring size finder</a>.`],
+    ['What if it arrives damaged or wrong?', 'Send us photos on WhatsApp the day it arrives, and keep the packaging. A short video of you opening the parcel helps too. We will put it right.'],
+    ['Can I return a made-to-order piece?', 'Usually not, because it is made only for you. We will agree this with you before we start.']]],
+  ['Sizes, gifts and care', [
+    ['How do I find a ring size without spoiling the surprise?', 'Borrow a ring they already wear and measure across the inside. Multiply that by 3.14 to get the length, then use our <a href="#ring-size">ring size finder</a>.'],
+    ['How do I order two sizes for couple rings?', 'Choose one size on the product page and write the second in the order note.'],
+    ['Do you gift wrap?', 'Yes. Tick the gift box at checkout and write your note there.'],
+    ['How do I clean my jewellery?', 'Use a soft dry cloth. Keep pieces away from perfume, chlorine and harsh cleaners, and store each one separately so they do not scratch.'],
+    ['Can I wear it in the shower or while cooking?', 'Better not. Soap, steam and oil dull the shine, and plated pieces wear faster. Take rings off before washing up.'],
+    ['How do I look after pote?', 'Keep the beads dry, because water weakens the thread. Lay the strands flat or hang them so they do not tangle, and have them restrung if the thread looks thin.']]]
+];
+
+// ---------- Pages ----------
+const PAGES = {
+  home: () => ['Home', `<section class="hero"><div><img class="hlogo" src="photos/logo.webp" alt="K Jewelleries" width="789" height="919"><p class="kick" style="margin:0 0 16px;font-size:14px;color:var(--gold)">Jewellery of Nepali traditions</p><h1>Shine with <i>elegance.</i></h1><p>Wedding sets, festival pieces and everyday gold tones, chosen for the days your family remembers.</p><div class="acts"><a class="btn" href="#shop">Explore the shop</a><a class="btn alt" href="#guide">Jewellery guide</a></div></div>${livePhoto()}</section>
+  <section class="vows" aria-label="Our promise">${VOWS.map((v, n) => `<div class="vow"><svg viewBox="0 0 40 40" aria-hidden="true" style="--d:${(.5 + n * 1.5).toFixed(1)}s">${v[0]}</svg><span><h3>${v[1]}</h3><p>${v[2]}</p></span></div>`).join('')}</section>
+  <section class="band"><div class="in"><div class="top mid"><p class="kick">Shop by occasion</p><h2>Our collections</h2></div><div class="occ">${Object.entries(OCC).map(([k, o]) => `<a href="#${k}">${img(o[2])}<div><h3>${o[0]}</h3>${o[1]}</div></a>`).join('')}</div></div></section>
+  <section class="band blush"><div class="in"><div class="top mid"><p class="kick">Chosen for you</p><h2>Featured jewellery</h2></div><div class="grid">${ITEMS.slice(0, 8).map(card).join('')}</div><div class="acts" style="justify-content:center"><a class="btn" href="#shop">See all ${ITEMS.length} pieces</a></div></div></section>
+  <section class="band"><div class="in split"><div class="pic" style="margin:0;aspect-ratio:5/4">${img('twist', 'Gold-tone twisted hoop earrings beside white stones')}</div><div><p class="kick">Our story</p><h2>Know what you are wearing</h2><p>Tilhari, pote, naugedi, jhumka: each has its own shape and its own moment. Our short guide shows what they are and when people wear them.</p><div class="acts"><a class="btn" href="#guide">Read the guide</a><a class="btn alt" href="#story">About us</a></div></div></div></section>
+  ${reviews()}
+  ${orderWays()}`],
+
+  shop: occ => { const o = OCC[occ]; return [o ? o[0] : 'Shop', page(o ? o[0] : 'All jewellery', o ? o[1] + '.' : 'Filter by type, or pick an occasion.', `<div class="chips">${[['shop', 'All occasions'], ...Object.entries(OCC).map(([k, v]) => [k, v[0]])].map(([k, n]) => `<a class="chip" style="display:inline-flex;align-items:center;text-decoration:none;${k === (occ || 'shop') ? 'background:var(--sun);border-color:var(--sun)' : ''}" href="#${k}"${k === (occ || 'shop') ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</div><div class="bar"><input type="search" id="q" aria-label="Search jewellery" placeholder="Search jewellery" value="${esc(filter.q)}"><select id="cat" aria-label="Type">${['All', ...new Set(ITEMS.map(p => p.cat))].map(c => `<option value="${c}"${c === filter.cat ? ' selected' : ''}>${c === 'All' ? 'All types' : c}</option>`).join('')}</select><select id="sort" aria-label="Sort">${[['featured', 'Featured'], ['low', 'Price: low to high'], ['high', 'Price: high to low']].map(([v, n]) => `<option value="${v}"${v === filter.sort ? ' selected' : ''}>${n}</option>`).join('')}</select></div><p id="count" class="soft" role="status" style="margin-bottom:18px"></p><div class="grid" id="grid"></div>`)]; },
+
+  product: p => [p.name, `<section class="band"><div class="in"><p class="crumb"><a href="#shop">Shop</a> / ${p.cat}</p><div class="split" style="align-items:start"><div class="card"><div class="pic" style="margin:0">${img(p.photo, p.name)}</div>${save(p)}</div><div><h1>${p.name}</h1><p class="price">${npr(p.price)}</p><p>${p.text}</p>${p.cat === 'Rings' ? `<label for="size" style="margin:22px 0 0;max-width:260px">Ring size (US)<select id="size"><option value="">Choose a size</option>${SIZES.map(s => `<option>${s}</option>`).join('')}</select></label><a href="#ring-size">Not sure? Find your size</a>` : ''}<div class="acts" style="margin-bottom:28px"><div class="qty"><button data-q="-1" aria-label="Fewer">−</button><span id="qty">1</span><button data-q="1" aria-label="More">+</button></div><button class="btn" data-add="${p.id}" style="flex:1 1 180px">Add to bag</button></div>${faq([['Metal, purity and weight', 'Ask us on WhatsApp for the exact metal, purity and weight before you order.'], ['Delivery and returns', `The shop confirms delivery cost before you pay. Unworn pieces can come back within ${SHOP.returnDays} days (sample policy).`], ['Looking after it', 'Put jewellery on last, after perfume and cream. Wipe with a soft dry cloth and store each piece on its own.']])}</div></div></div></section><section class="band blush"><div class="in"><div class="top"><h2>Goes well with</h2></div><div class="grid">${ITEMS.filter(x => x !== p && x.cat !== p.cat && x.occ.some(o => p.occ.includes(o))).slice(0, 4).map(card).join('')}</div></div></section>`],
+
+  guide: () => ['Jewellery guide', page('Four pieces worth knowing', 'Customs differ between communities and families, so treat this as a starting point. The photos show traditional examples, not pieces in this shop.', `<div class="pieces">${GUIDE.map(g => `<article><div class="pic">${img(g[1], g[2])}</div><h2>${g[0]}</h2><p>${g[3]}</p><button class="btn alt" data-story="${g[1]}">Read its story</button></article>`).join('')}</div>`) + `<section class="band tales" id="tales"><div class="in"><div class="top mid"><p class="kick">Handed on for generations</p><h2>The story behind each piece</h2></div>
+  <div class="tabs" role="tablist" aria-label="Choose a piece">${STORIES.map((h, n) => `<button role="tab" id="tab-${h.photo}" data-tab="${n}" aria-controls="tale" aria-selected="${!n}" tabindex="${n ? -1 : 0}"><span lang="ne">${h.nepali}</span>${h.name}</button>`).join('')}</div>
+  <div id="tale" role="tabpanel" aria-labelledby="tab-tilhari">${tale(0)}</div></div></section>
+  <section class="band dark"><div class="in ours"><div><h2>Does your family tell it differently?</h2><p>These stories are passed on by word of mouth, and sources do not always agree. We would love to hear yours.</p><div class="acts"><a class="btn sun" target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent('Namaste! I have a family jewellery story to share.')}">Share your story</a></div></div><div><h4>Read more</h4><ul>${READ.map(l => `<li><a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a></li>`).join('')}</ul></div></div></section>`],
+
+  size: () => ['Ring size', page('Find your ring size', 'Wrap a thin strip of paper around your finger, mark where it meets, and measure the length in millimetres.', `<div class="split" style="margin-top:36px"><div><label for="mm">Length around your finger: <output id="mmOut"></output><input type="range" id="mm" min="48" max="69" step="0.5" value="${esc(drafts.mm || 54.5)}"></label><p class="soft">Measure in the evening, when fingers are at their largest. If you fall between two sizes, take the larger one. The result is a guide; a jeweller can measure you exactly.</p></div><div class="sum"><p>Your US size is about</p><p class="size" id="sizeOut"></p><p id="dia"></p><div class="acts"><button class="btn" data-rings>Shop rings</button></div></div></div>`)],
+
+  story: () => ['Our story', `<section class="band"><div class="in split"><div><p class="kick">Our story</p><h1>Beauty crafted with love</h1><p style="margin-top:20px">In Nepal, jewellery is more than decoration. Tilhari and pote speak of marriage, a gift at Tihar carries affection, and family pieces pass from mother to daughter.</p><p>K Jewelleries, in Butwal, brings these traditions together with modern designs. The collection is built around the days people dress up for: a wedding, Teej, Dashain, Bhai Tika. Then there are the quiet pieces for every day in between.</p><div class="acts"><a class="btn" href="#shop">See the pieces</a></div></div><div class="pic" style="margin:0">${img('twist', 'Gold-tone twisted hoop earrings beside white stones')}</div></div></section><section class="band dark"><div class="in"><h2>Our promise</h2><ul class="steps">${[['Clear prices', 'The price on the page is the price of the piece.'], ['Plain facts', 'Metal, purity and weight stated before you pay.'], ['A real reply', 'Questions answered by a person who knows the stock.'], ['Ready to give', 'Every order boxed, with a handwritten note on request.']].map(s => `<li><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join('')}</ul></div></section>`],
+
+  help: () => ['Help', page('How can we help?', 'Answers to what people ask before buying jewellery. These are sample policies, to be confirmed before the shop opens.', `<div class="find"><input type="search" id="hq" aria-label="Search questions" placeholder="Search, for example: delivery, ring, gold"></div><p id="hnone" role="status"></p><div class="faq" id="faq">${HELP().map(([t, q]) => `<section><h2>${t}</h2>${faq(q)}</section>`).join('')}</div><div class="still"><div><h2>Still not sure?</h2><p>Ask us on WhatsApp, daily from 10 am to 7 pm.</p></div><a class="btn" target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}">Ask on WhatsApp</a></div>`)],
+
+  contact: () => ['Contact', page('Ask us anything', 'Write your question here, then send it on WhatsApp.', `<div class="split" style="align-items:start;margin-top:32px"><div>${field('cName', 'Your name', 'autocomplete="name"')}${field('cMsg', 'Your question', 'rows="5"', 'textarea')}<div class="acts" style="margin-top:0"><a class="btn" id="waMsg" target="_blank" rel="noopener" href="${ask()}">Open WhatsApp</a><button class="btn alt" id="copyMsg">Copy message</button></div></div><div class="sum"><h3>Visit</h3><p>Traffic Chowk, Butwal<br>Rupandehi, Nepal<br>Daily, 10 am to 7 pm</p><h3 style="margin-top:20px">Call or message</h3><p>WhatsApp: +977 9869589922<br>Phone: 071-500000<br>Email: karunabhusal21@gmail.com</p></div></div>`)],
+
+  saved: () => ['Saved pieces', page('Saved pieces', saved.length ? '' : 'Nothing saved yet. Tap the heart on any piece to keep it here.', saved.length ? `<div class="grid" style="margin-top:30px">${saved.map(i => card(find(i))).join('')}</div>` : '<div class="acts"><a class="btn" href="#shop">Browse the shop</a></div>')],
+
+  checkout: () => ['Checkout', !bag.length ? page('Your bag is empty', 'Add a piece and come back here.', '<div class="acts"><a class="btn" href="#shop">Browse the shop</a></div>') : page('Checkout', '', `<div class="split" style="align-items:start;margin-top:30px"><form id="form">${field('name', 'Full name', 'required autocomplete="name"')}${field('phone', 'Phone number', 'type="tel" required autocomplete="tel" pattern="[0-9+ \\-]{7,17}" title="7 to 17 digits"')}${field('city', 'City or district', 'required autocomplete="address-level2"')}${field('addr', 'Delivery address', 'rows="2" required autocomplete="street-address"', 'textarea')}<label for="pay">How you would like to pay<select id="pay">${SHOP.payments.map(p => `<option${p === drafts.pay ? ' selected' : ''}>${p}</option>`).join('')}</select></label><label class="check" for="gift"><input type="checkbox" id="gift"${drafts.gift ? ' checked' : ''}> Put it in a gift box</label>${field('onote', 'Gift message or order note (optional)', 'rows="2"', 'textarea')}<button class="btn" style="width:100%">Review order message</button></form><div class="sum"><h3>Your order</h3>${bag.map(l => `<div class="row"><span>${find(l.id).name} × ${l.qty}${l.size ? `<small>Size ${esc(l.size)}</small>` : ''}</span><span>${npr(find(l.id).price * l.qty)}</span></div>`).join('')}<div class="row" style="border:0"><strong>Total</strong><strong>${npr(total())}</strong></div><p class="soft">Prices are samples for now. Delivery is added once the shop confirms your order.</p></div></div>`)],
+
+  review: () => !order ? PAGES.checkout() : ['Order message', page('Your order message is ready', SHOP.whatsapp ? 'Nothing has been sent yet. Open WhatsApp and press send.' : 'In a live shop, this would open in WhatsApp. This is a sample, so nothing has been sent.', `<pre id="msg">${esc(order)}</pre><div class="acts">${SHOP.whatsapp ? `<a class="btn" target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent(order)}">Open WhatsApp</a>` : ''}<button class="btn" id="copyOrder">Copy message</button><a class="btn alt" href="#checkout">Edit details</a><button class="btn alt" id="clear">Empty bag and finish</button></div>`)]
+};
+
+// ---------- Router ----------
+let route = '';
+function show(move = true) {
+  const k = location.hash.slice(1) || 'home', p = find(k);
+  if (k === 'view') return;
+  if (k !== route) qty = 1;
+  route = k; piece = 0;
+  const [title, html] = p ? PAGES.product(p) : k === 'shop' ? PAGES.shop() : OCC[k] ? PAGES.shop(k) : k === 'ring-size' ? PAGES.size() : ['home', 'guide', 'story', 'help', 'contact', 'saved', 'checkout', 'review'].includes(k) ? PAGES[k]() : ['Not found', page('We could not find that page', 'The link may be old.', '<div class="acts"><a class="btn" href="#shop">Go to the shop</a></div>')];
+  $('view').innerHTML = html;
+  document.title = k === 'home' ? SHOP.name : title + ' | ' + SHOP.name;
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.hash === '#' + k || (a.hash === '#shop' && (!!p || !!OCC[k]))));
+  $('nav').classList.remove('open'); $('menu').setAttribute('aria-expanded', false);
+  if ($('grid')) list();
+  if ($('mm')) ring();
+  if ($('revs')) glide();
+  if (move) { scrollTo(0, 0); $('view').focus({ preventScroll: true }); }
+}
+function list() {
+  const q = filter.q.trim().toLowerCase();
+  const r = ITEMS.filter(p => (!OCC[route] || p.occ.includes(route)) && (filter.cat === 'All' || p.cat === filter.cat) && (p.name + p.cat + p.line + p.occ).toLowerCase().includes(q));
+  if (filter.sort !== 'featured') r.sort((a, b) => filter.sort === 'low' ? a.price - b.price : b.price - a.price);
+  $('count').textContent = r.length + (r.length === 1 ? ' piece' : ' pieces');
+  $('grid').innerHTML = r.map(card).join('') || '<div><p>Nothing matches.</p><button class="btn alt" data-reset>Clear filters</button></div>';
+}
+function ring() { // US size from inside diameter: size = (mm - 11.63) / 0.8128
+  const c = +$('mm').value, d = c / Math.PI;
+  $('mmOut').textContent = c + ' mm';
+  $('sizeOut').textContent = Math.round((d - 11.63) / .8128 * 2) / 2;
+  $('dia').textContent = 'Inside diameter ' + d.toFixed(1) + ' mm';
+}
+
+// ---------- Bag ----------
+function drawBag() {
+  keep('karuna-bag', bag); keep('karuna-saved', saved);
+  $('nBag').textContent = bag.reduce((t, l) => t + l.qty, 0) || ''; $('nSaved').textContent = saved.length || '';
+  $('lines').innerHTML = bag.map((l, i) => { const p = find(l.id); return `<div class="line">${img(p.photo)}<div><strong>${p.name}</strong>${l.size ? `<div class="soft">Size ${esc(l.size)}</div>` : ''}<div>${npr(p.price * l.qty)}</div><div class="qty" style="margin-top:8px"><button data-line="${i}" data-d="-1" aria-label="Fewer ${p.name}">−</button><span>${l.qty}</span><button data-line="${i}" data-d="1" aria-label="More ${p.name}">+</button></div></div></div>`; }).join('') || '<p style="padding:24px 0">Your bag is empty.</p>';
+  $('bagEnd').innerHTML = bag.length ? `<div class="row"><strong>Total</strong><strong>${npr(total())}</strong></div><a class="btn" style="width:100%;margin-top:14px" href="#checkout">Go to checkout</a>` : '<a class="btn" style="width:100%" href="#shop">Browse the shop</a>';
+}
+function bagOpen(on) { const was = $('bag').classList.contains('open'); $('bag').classList.toggle('open', on); $('shade').classList.toggle('open', on); document.body.style.overflow = on ? 'hidden' : ''; if (on) { $('toast').classList.remove('show'); $('closeBag').focus(); } else if (was) $('openBag').focus({ preventScroll: true }); }
+let timer;
+function toast(t) { $('toast').textContent = t; $('toast').classList.add('show'); clearTimeout(timer); timer = setTimeout(() => $('toast').classList.remove('show'), 2400); }
+const copy = t => navigator.clipboard.writeText(t).then(() => toast('Message copied'), () => toast('Copy is blocked here. Select the text instead.'));
+
+// ---------- Events ----------
+document.addEventListener('click', e => {
+  const a = e.target.closest('a'); if (a && a.closest('#bag')) bagOpen(false);
+  const b = e.target.closest('button'); if (!b) return;
+  const d = b.dataset;
+  if (d.add) {
+    const s = $('size'), own = route === d.add;
+    if (own && s && !s.value) { s.focus(); return toast('Choose a ring size first'); }
+    const size = own && s ? s.value : '', n = own ? qty : 1, l = bag.find(x => x.id === d.add && x.size === size);
+    if (l) l.qty += n; else bag.push({ id: d.add, size, qty: n });
+    drawBag(); toast(find(d.add).name + ' added to your bag');
+  }
+  if (d.save) { saved = saved.includes(d.save) ? saved.filter(x => x !== d.save) : [...saved, d.save]; drawBag(); if (route === 'saved') show(false); else document.querySelectorAll(`[data-save="${d.save}"]`).forEach(x => x.setAttribute('aria-pressed', saved.includes(d.save))); }
+  if (d.q) { qty = Math.max(1, qty + +d.q); $('qty').textContent = qty; }
+  if (d.line) { const i = +d.line; bag[i].qty += +d.d; if (bag[i].qty < 1) bag.splice(i, 1); drawBag(); (document.querySelector(`[data-line="${i}"][data-d="${d.d}"]`) || $('closeBag')).focus(); if (route === 'checkout') show(false); }
+  if ('reset' in d) { filter = { cat: 'All', q: '', sort: 'featured' }; show(false); }
+  if ('rings' in d) { filter = { cat: 'Rings', q: '', sort: 'featured' }; location.hash = 'shop'; }
+  if (d.tab) openTale(+d.tab);
+  if (d.story) openTale(STORIES.findIndex(x => x.photo === d.story)), $('tales').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  if (d.rev) { const l = $('revs'), w = l.querySelector('.rev').offsetWidth + 16; revWait = performance.now() + 4000; if (d.rev < 0 && l.scrollLeft < w) l.scrollLeft += l.firstElementChild.offsetWidth; l.scrollBy({ left: d.rev * w, behavior: 'smooth' }); }
+  if (b.id === 'revPause') { revStop = !revStop; revWait = 0; b.setAttribute('aria-label', revStop ? 'Play moving reviews' : 'Pause moving reviews'); b.querySelector('path').setAttribute('d', revStop ? 'M4 2l10 6-10 6z' : 'M4 3h2.500v10H4zM9.500 3H12v10H9.500z'); }
+  if (b.id === 'openBag') bagOpen(true);
+  if (b.id === 'rest') { const off = b.parentNode.classList.toggle('held'); b.setAttribute('aria-label', off ? 'Play animation' : 'Pause animation'); b.querySelector('path').setAttribute('d', off ? 'M4 2l10 6-10 6z' : 'M4 3h2.500v10H4zM9.500 3H12v10H9.500z'); }
+  if (b.id === 'still') { const off = b.closest('.note').classList.toggle('held'); b.setAttribute('aria-pressed', off); b.setAttribute('aria-label', off ? 'Play moving text' : 'Pause moving text'); b.querySelector('path').setAttribute('d', off ? 'M4 2l10 6-10 6z' : 'M4 3h2.500v10H4zM9.500 3H12v10H9.500z'); }
+  if (b.id === 'closeBag' || b.id === 'shade') bagOpen(false);
+  if (b.id === 'menu') b.setAttribute('aria-expanded', $('nav').classList.toggle('open'));
+  if (b.id === 'copyOrder') copy(order);
+  if (b.id === 'copyMsg') { if (!$('cMsg').value.trim()) { $('cMsg').focus(); return toast('Write your question first'); } copy(question()); }
+  if (b.id === 'clear') { bag = []; order = null; drafts = {}; try { sessionStorage.removeItem('karuna-form'); } catch {} drawBag(); location.hash = 'home'; toast('Bag emptied'); }
+});
+document.addEventListener('keydown', e => {
+  if (e.target.dataset?.tab && /^Arrow(Left|Right)$/.test(e.key)) { e.preventDefault(); return openTale(piece + (e.key === 'ArrowRight' ? 1 : -1), true); }
+  if (!$('bag').classList.contains('open')) return;
+  if (e.key === 'Escape') bagOpen(false);
+  if (e.key === 'Tab') { const f = [...$('bag').querySelectorAll('button,a')], i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f.at(-1).focus(); } else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); } }
+});
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (t.id === 'hq') {
+    const words = t.value.toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+    document.querySelectorAll('#faq section').forEach(x => { let any = 0; x.querySelectorAll('details').forEach(d => { const hit = words.every(w => (x.firstElementChild.textContent + d.textContent).toLowerCase().includes(w)); d.hidden = !hit; any += hit; }); x.hidden = !any; n += any; });
+    $('hnone').textContent = !words.length ? '' : n ? n + (n === 1 ? ' answer' : ' answers') : 'No answer for that yet. Ask us on WhatsApp below.';
+    return;
+  }
+  if (t.id === 'q') { filter.q = t.value; return list(); }
+  if (t.id === 'cat' || t.id === 'sort') { filter[t.id] = t.value; return list(); }
+  if (t.id === 'mm') ring();
+  if (t.id === 'size') return;
+  drafts[t.id] = t.type === 'checkbox' ? t.checked : t.value; try { sessionStorage.setItem('karuna-form', JSON.stringify(drafts)); } catch {}
+  if ($('waMsg')) $('waMsg').href = ask();
+});
+document.addEventListener('submit', e => {
+  e.preventDefault(); const v = i => $(i).value.trim();
+  order = [`Hello ${SHOP.name}, I would like to order:`, '', ...bag.map((l, i) => `${i + 1}. ${find(l.id).name}${l.size ? ` (size ${l.size})` : ''} x ${l.qty} = ${npr(find(l.id).price * l.qty)}`), '', `Total before delivery: ${npr(total())}`, '', `Name: ${v('name')}`, `Phone: ${v('phone')}`, `Address: ${v('addr')}, ${v('city')}`, `Payment: ${v('pay')}`, `Gift box: ${$('gift').checked ? 'Yes' : 'No'}`, ...(v('onote') ? [`Note: ${v('onote')}`] : [])].join('\n');
+  location.hash = 'review';
+});
+addEventListener('hashchange', () => show());
+drawBag(); show(false);
+}
+</script>
+</body>
+</html>
